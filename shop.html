@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131210">
+<title>Shop Menswear | SK 47 Theruvukadai</title>
+<meta name="description" content="SK 47 Mens Wear, Theruvukadai. Year End Sale — overshirts, tees, denim jackets and shirts. Order on WhatsApp with cash on delivery.">
+
+<!-- Typography -->
+<link rel="preload" href="assets/fonts/files/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/archivo.css">
+
+<link rel="stylesheet" href="tailwind.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="shop">
+<a class="skip" href="#main">Skip to content</a>
+<div class="toast-region fixed bottom-4 [left:50%] z-[300] grid gap-2 w-max [max-width:calc(100vw_-_32px)] [pointer-events:none]" id="toastRegion" role="status" aria-live="polite"></div>
+
+<!-- ══════════ 2 · Header ══════════ -->
+<header class="header sticky [top:0] z-[60] [background:#fff] [color:#171717] [border-bottom:1px_solid_#e8e8e8]">
+  <div class="wrap header__inner [width:min(var(--wrap),calc(100%_-_2_*_var(--pad)))] [margin-inline:auto] flex items-center justify-between [min-height:var(--header-h)] [gap:clamp(12px,2vw,28px)]">
+    <a class="brand" href="index.html" aria-label="SK 47 Mens Wear — Home">
+      <span class="logo w-[126px] h-auto block [color:var(--primary-text)]" aria-hidden="true"><img src="assets/sk47-logo.svg" width="307" height="181" alt=""></span>
+    </a>
+
+    <nav class="nav flex items-center [gap:clamp(12px,1.7vw,24px)] max-[1100px]:hidden" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <div class="mega-root">
+<button id="megaToggle" type="button" class="mega-toggle inline-flex items-center gap-1 py-2 text-[length:var(--label)] tracking-[.13em] uppercase font-medium" aria-expanded="false" aria-controls="megaMenu">Categories <svg class="mega-chevron w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></button>
+<div id="megaMenu" class="mega-panel absolute top-full inset-x-0 bg-white text-neutral-900 border-t border-neutral-200 shadow-xl z-[61]" hidden>
+<div class="wrap [width:min(var(--wrap),calc(100%_-_2_*_var(--pad)))] mx-auto grid [grid-template-columns:190px_minmax(0,1fr)] gap-8 py-7">
+<div class="border-r border-neutral-200 pr-6 flex flex-col gap-2"><p class="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-2">Explore menswear</p><a href="shop.html" class="mega-text-link">Shop all</a><a href="index.html#new-arrivals" class="mega-text-link">New arrivals</a><a href="shop.html?category=sale" class="mega-text-link">Sale</a><a href="index.html#shop-by-price" class="mega-text-link">Shop by budget</a></div>
+<div class="grid grid-cols-4 gap-4"><a href="shop.html?category=shirts" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:0%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Shirts<span aria-hidden="true">→</span></span></a><a href="shop.html?category=tees" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:33.333%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">T-shirts<span aria-hidden="true">→</span></span></a><a href="shop.html?category=jeans" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:66.667%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Denim<span aria-hidden="true">→</span></span></a><a href="shop.html?category=jackets" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:100%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Jackets<span aria-hidden="true">→</span></span></a></div>
+</div></div></div>
+      <a href="shop.html" aria-current="page">Shop</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#location">Visit</a>
+    </nav>
+
+    <div class="header__actions flex items-center gap-1">
+      <button class="iconbtn inline-flex items-center justify-center w-11 h-11 rounded-full" id="searchOpen" type="button" aria-label="Search SK 47" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+
+      <a class="v5-saved-link relative inline-flex w-11 h-11 items-center justify-center text-neutral-900" href="shop.html?wishlist=1" aria-label="Saved items"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg><span data-saved-count class="absolute top-1 right-0 rounded-full bg-neutral-900 text-white text-[10px] leading-none min-w-4 px-1 py-1 text-center" hidden>0</span></a>
+<button class="iconbtn cart-badge inline-flex items-center justify-center w-11 h-11 rounded-full relative" id="cartOpen" type="button" aria-label="Open cart" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path>
+          <path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path>
+        </svg>
+        <span class="cart-badge__n absolute top-[2px] right-[2px] z-[2] min-w-[18px] h-[18px] [padding:0_4px] grid [background:var(--accent)] [color:var(--accent-contrast)] [border-radius:99px] [font-size:.625rem] font-bold [line-height:1]" id="cartBadge" aria-hidden="true">0</span>
+      </button>
+
+      <a class="header__wa inline-flex items-center gap-[7px] min-h-11 [padding:0_12px] [font-size:var(--label)] font-medium [letter-spacing:.13em] uppercase max-[1100px]:hidden" href="https://wa.me/917200240311" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.44 0 9.84-4.4 9.84-9.84C21.9 6.4 17.48 2 12.04 2Zm5.76 14.06c-.24.68-1.4 1.3-1.94 1.34-.5.05-.98.23-3.3-.7-2.8-1.12-4.56-3.98-4.7-4.16-.14-.18-1.12-1.5-1.12-2.86 0-1.36.7-2.02.96-2.3.24-.26.54-.32.72-.32h.52c.16 0 .38-.06.6.46.22.54.78 1.9.84 2.04.06.14.1.3.02.48-.08.18-.16.3-.32.48-.16.18-.34.4-.48.54-.16.14-.32.3-.14.6.18.3.8 1.32 1.72 2.14 1.18 1.06 2.18 1.38 2.48 1.54.3.16.48.14.66-.08.18-.22.76-.88.96-1.18.2-.3.4-.24.68-.14.28.1 1.76.84 2.06.98.3.14.5.22.58.34.08.12.08.7-.16 1.38Z"/>
+        </svg>
+        WhatsApp
+      </a>
+
+      <a class="iconbtn iconbtn--wa hidden items-center justify-center w-11 h-11 rounded-full max-[1100px]:inline-flex" href="https://wa.me/917200240311" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.44 0 9.84-4.4 9.84-9.84C21.9 6.4 17.48 2 12.04 2Zm5.76 14.06c-.24.68-1.4 1.7-1.94 1.74-.5.05-1.02.23-3.34-.7-2.8-1.12-4.56-3.98-4.7-4.16-.14-.18-1.12-1.5-1.12-2.86 0-1.36.7-2.02.96-2.3.24-.26.54-.32.72-.32h.52c.16 0 .38-.06.6.46.22.54.78 1.9.84 2.04.06.14.1.3.02.48-.08.18-.16.3-.32.48-.16.18-.34.4-.48.54-.16.14-.32.3-.14.6.18.3.8 1.32 1.72 2.14 1.18 1.06 2.18 1.4 2.48 1.56.3.16.48.14.66-.08.18-.22.76-.9.96-1.2.2-.3.4-.24.68-.14.28.1 1.76.86 2.06 1 .3.14.5.22.58.34.08.12.06.7-.18 1.36Z"/>
+        </svg>
+      </a>
+
+      <button class="iconbtn menu-btn hidden items-center justify-center w-11 h-11 rounded-full max-[1100px]:inline-flex" id="menuBtn" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobilenav grid [grid-template-rows:0fr] [border-top:0_solid_transparent] [background:var(--surface)]" id="mobileNav" inert aria-hidden="true" aria-label="Mobile primary">
+    <div class="mobilenav__clip overflow-hidden min-h-0">
+      <div class="mobilenav__links">
+        <a href="index.html">Home</a>
+        <div class="mobile-category px-[var(--pad)] py-4 border-b border-neutral-200"><p class="text-xs font-semibold tracking-widest uppercase text-neutral-500 mb-3">Shop by category</p><div class="grid grid-cols-2 gap-3"><a href="shop.html?category=shirts" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:0%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Shirts<span aria-hidden="true">→</span></span></a><a href="shop.html?category=tees" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:33.333%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">T-shirts<span aria-hidden="true">→</span></span></a><a href="shop.html?category=jeans" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:66.667%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Denim<span aria-hidden="true">→</span></span></a><a href="shop.html?category=jackets" class="mega-card group block min-w-0"><span class="mega-photo block w-full aspect-square overflow-hidden bg-neutral-200 bg-no-repeat bg-[length:400%_auto] [background-position:100%_center]" aria-hidden="true"></span><span class="flex items-center justify-between gap-2 pt-2 text-sm font-medium normal-case tracking-normal">Jackets<span aria-hidden="true">→</span></span></a></div></div>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#location">Visit</a>
+      </div>
+      <div class="mobilenav__actions flex gap-[10px] [padding:14px_var(--pad)_18px]">
+        <a class="btn btn--outline btn--sm relative overflow-hidden inline-flex items-center justify-center [gap:var(--s2)] [background:var(--btn-bg)] [color:var(--btn-fg)] [border:1px_solid_var(--btn-border)] [border-radius:var(--radius)] font-semibold [letter-spacing:.14em] uppercase min-h-11 [padding:0_18px] [font-size:.625rem]" href="tel:+917200240311">Call</a>
+        <a class="btn btn--sm relative overflow-hidden inline-flex items-center justify-center [gap:var(--s2)] [background:var(--btn-bg)] [color:var(--btn-fg)] [border:1px_solid_var(--btn-border)] [border-radius:var(--radius)] font-semibold [letter-spacing:.14em] uppercase min-h-11 [padding:0_18px] [font-size:.625rem]" href="https://wa.me/917200240311" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="bg-white">
+<section class="bg-[#f6f6f4] border-b border-neutral-200 py-7 md:py-10"><div class="wrap [width:min(var(--wrap),calc(100%_-_2_*_var(--pad)))] mx-auto"><p class="text-xs text-neutral-600 mb-3"><a href="index.html" class="underline">Home</a> / Shop</p><h1 id="shopHeading" class="text-3xl md:text-5xl">Shop menswear</h1><p class="text-xs text-neutral-600 mt-2">Illustrative catalogue · Confirm current prices and stock with the store.</p><p class="text-sm text-neutral-600 mt-2">Find your next everyday fit.</p></div></section>
+<section class="wrap [width:min(var(--wrap),calc(100%_-_2_*_var(--pad)))] mx-auto py-6 md:py-9" id="new-arrivals">
+<section id="styleAssist" class="mb-6 border border-neutral-200 bg-[#f6f6f4] p-4 sm:p-5" aria-labelledby="styleTitle">
+<div class="flex flex-wrap items-center justify-between gap-3"><div><h2 id="styleTitle" class="text-xl font-bold">Find your style</h2><p class="text-sm text-neutral-600 mt-1">Discover colours you like or find a piece to match something you own.</p></div><button id="styleToggle" type="button" aria-expanded="false" aria-controls="stylePanel" class="border border-neutral-900 bg-white px-4 py-3 text-sm font-semibold">Style assistant <span aria-hidden="true">＋</span></button></div>
+<div id="stylePanel" class="mt-5 pt-5 border-t border-neutral-300" hidden>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:divide-x lg:divide-neutral-300">
+<div><h3 class="text-base font-bold mb-2">Find my colours</h3><p class="text-xs text-neutral-600 mb-3">Optional, self-selected preferences. No photo or skin information is stored or sent.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><label class="text-sm font-medium">Undertone<select id="toneSelect" class="v5-field w-full mt-1"><option value="any">Not sure / any</option><option value="warm">Warm</option><option value="cool">Cool</option><option value="neutral">Neutral</option></select></label>
+<label class="text-sm font-medium">Skin depth (optional)<select id="depthSelect" class="v5-field w-full mt-1"><option value="any">Skip / any</option><option value="light">Light</option><option value="medium">Medium</option><option value="deep">Deep</option></select></label></div>
+<p class="text-xs text-neutral-600 mt-2">Warm: golden or peach tones; cool: rosy tones; neutral: a mix. Unsure? Skip this choice.</p><div id="palettePreview" class="flex flex-wrap gap-2 mt-3" aria-label="Suggested colours"></div><p id="paletteHint" class="text-xs text-neutral-600 mt-2" aria-live="polite">Choose preferences to explore colour suggestions.</p>
+<label class="flex items-center gap-2 text-sm mt-3"><input type="checkbox" id="paletteOnly" class="accent-neutral-900"> Only show suggested colours</label><button type="button" id="clearPalette" class="text-xs underline mt-3">Reset colour preferences</button></div>
+<div class="lg:pl-5"><h3 class="text-base font-bold mb-2">Complete an outfit</h3><p class="text-xs text-neutral-600 mb-3">Start from a shirt, T-shirt or jeans, including colours you already own.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><label class="text-sm font-medium">I want to match<select id="matchPiece" class="v5-field w-full mt-1"><option value="">Choose an item</option><option value="top">A shirt / top</option><option value="bottom">A pair of pants</option></select></label><label class="text-sm font-medium">Its colour<select id="matchColor" class="v5-field w-full mt-1" disabled><option value="">Choose a colour</option></select></label></div>
+<label class="block text-sm font-medium mt-3">Or select a product from the catalogue<select id="matchProduct" class="v5-field w-full mt-1"><option value="">Choose a product</option></select></label>
+<div id="matchPreview" class="flex flex-wrap items-center gap-3 mt-3" hidden></div><div id="outfitPalette" class="flex flex-wrap gap-2 mt-3" aria-label="Coordinating colour ideas"></div><div id="outfitPair" class="mt-3" hidden></div><p id="matchHint" class="text-xs text-neutral-600 mt-2" aria-live="polite">Choose a piece and colour to see coordinating items.</p><button type="button" id="clearMatch" class="text-xs underline mt-3">Clear outfit match</button></div>
+</div><div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-neutral-300 pt-4"><p class="text-xs text-neutral-600 max-w-xl">Style suggestions are subjective. Screen colours and actual garments may differ. Wear what you enjoy.</p><button id="styleResults" type="button" class="bg-neutral-900 text-white px-4 py-3 text-sm font-semibold">View results</button></div></div></section><div class="flex flex-wrap items-center justify-between gap-3 mb-5 border-b border-neutral-200 pb-4">
+<label class="flex-1 min-w-[180px] max-w-[420px]"><span class="sr-only">Search products</span><input id="catalogSearch" class="v5-field w-full" type="search" placeholder="Search shirts, jeans, jackets…"></label>
+<label class="flex items-center gap-2 text-xs font-semibold"><span class="hidden sm:inline">Sort by</span><select id="sortFilter" class="v5-field"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="discount">Best discount</option><option value="name-asc">Name: A–Z</option></select></label>
+<button type="button" id="filterToggle" class="md:hidden border border-neutral-300 px-4 py-3 text-xs font-semibold" aria-controls="catalogFilters" aria-expanded="false">Filters <span id="filterBadge"></span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-[220px_minmax(0,1fr)] gap-6 lg:gap-9">
+<aside id="catalogFilters" class="v5-filter-panel border border-neutral-200 md:border-0 md:border-r md:pr-5 p-4 md:p-0" aria-label="Product filters">
+<div class="flex items-center justify-between gap-2 pb-4"><h2 class="text-lg">Filters</h2><button class="text-xs underline font-semibold" type="button" id="clearFilters">Clear all</button></div>
+<details open class="border-t border-neutral-200 py-4"><summary class="text-sm font-semibold cursor-pointer">Category</summary><div class="grid gap-1 mt-3" id="filterChips"><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="all" aria-pressed="true"><span>All styles</span><span class="text-xs" data-count="all">0</span></button><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="shirts" aria-pressed="false"><span>Shirts</span><span class="text-xs" data-count="shirts">0</span></button><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="tees" aria-pressed="false"><span>T-shirts</span><span class="text-xs" data-count="tees">0</span></button><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="jeans" aria-pressed="false"><span>Jeans</span><span class="text-xs" data-count="jeans">0</span></button><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="jackets" aria-pressed="false"><span>Jackets</span><span class="text-xs" data-count="jackets">0</span></button><button class="fchip v5-category-choice flex w-full items-center justify-between gap-2 text-sm px-3 py-2 text-left" type="button" data-filter="sale" aria-pressed="false"><span>On sale</span><span class="text-xs" data-count="sale">0</span></button></div></details>
+<details open class="border-t border-neutral-200 py-4"><summary class="text-sm font-semibold cursor-pointer">Colour</summary><div id="colourFilters" class="grid gap-2 mt-3"></div></details><details open class="border-t border-neutral-200 py-4"><summary class="text-sm font-semibold cursor-pointer">Price range</summary><label class="sr-only" for="priceFilter">Price range</label><select class="v5-field w-full mt-3" id="priceFilter"><option value="all">All prices</option><option value="under1000">Under ₹1,000</option><option value="1000to1499">₹1,000–1,499</option><option value="1500plus">₹1,500 and above</option></select></details>
+<details open class="border-t border-neutral-200 py-4"><summary class="text-sm font-semibold cursor-pointer">Available size</summary><label class="sr-only" for="sizeFilter">Available size</label><select id="sizeFilter" class="v5-field w-full mt-3"><option value="all">All sizes</option></select></details>
+<label class="flex items-center gap-2 py-4 border-t border-neutral-200 text-sm"><input id="wishlistFilter" type="checkbox" class="accent-neutral-900"> Saved items only</label>
+<button type="button" id="filterDone" class="md:hidden bg-neutral-900 text-white w-full p-3 text-sm font-semibold">View results</button>
+</aside>
+<div class="min-w-0"><div class="flex flex-wrap items-center justify-between gap-2 mb-4"><p class="text-sm font-semibold" id="filterMeta" tabindex="-1" aria-live="polite"></p><div id="activeFilters" class="flex gap-2 flex-wrap"></div></div>
+<div class="grid-products v5-products grid grid-cols-2 lg:grid-cols-3 gap-x-3 gap-y-7 md:gap-x-5" id="catalogGrid">
+<article class="pcard flex flex-col" data-reveal="card" data-name="Workwear Jacket" data-cat="jackets" data-price="1899" data-old="3799" data-sale="50" data-id="p1">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 50% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p1.html" aria-label="View Workwear Jacket"><img src="assets/products/p1.webp"
+                 alt="Workwear jacket in earth tones" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p1" aria-pressed="false" aria-label="Save Workwear Jacket"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p1.html">Workwear Jacket</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Poly-cotton · Roomy</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p1.html">Workwear Jacket</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹1,899</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹3,799</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹1,900</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#646547" aria-hidden="true"></span>Olive green</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Workwear Jacket">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn is-out min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false" disabled title="Out of stock">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p1.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Heavyweight Tee" data-cat="tees" data-price="549" data-old="899" data-sale="39" data-id="p2">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 39% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p2.html" aria-label="View Heavyweight Tee"><img src="assets/products/p2.webp"
+                 alt="Heavyweight cotton tee" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p2" aria-pressed="false" aria-label="Save Heavyweight Tee"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p2.html">Heavyweight Tee</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Cotton · Regular fit</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p2.html">Heavyweight Tee</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹549</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹899</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹350</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#3c3d3e" aria-hidden="true"></span>Charcoal</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Heavyweight Tee">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p2.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Relaxed Fit Jeans" data-cat="jeans" data-price="1299" data-old="2199" data-sale="41" data-id="p3">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 41% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p3.html" aria-label="View Relaxed Fit Jeans"><img src="assets/products/p3.webp"
+                 alt="Relaxed fit jeans" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p3" aria-pressed="false" aria-label="Save Relaxed Fit Jeans"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p3.html">Relaxed Fit Jeans</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Denim · Mid rise</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p3.html">Relaxed Fit Jeans</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹1,299</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹2,199</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹900</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#4f7490" aria-hidden="true"></span>Mid blue</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Relaxed Fit Jeans — sizes 30 to 36">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">30</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">32</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">34</button>
+              <button class="size-btn is-out min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false" disabled title="Out of stock">36</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p3.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Oxford Shirt" data-cat="shirts" data-price="999" data-old="1699" data-sale="41" data-id="p4">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 41% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p4.html" aria-label="View Oxford Shirt"><img src="assets/products/p4.webp"
+                 alt="Oxford shirt" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p4" aria-pressed="false" aria-label="Save Oxford Shirt"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p4.html">Oxford Shirt</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Cotton blend · Slim</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p4.html">Oxford Shirt</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹999</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹1,699</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹700</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#a3bdd6" aria-hidden="true"></span>Light blue</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Oxford Shirt">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p4.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Classic White Shirt" data-cat="shirts" data-price="899" data-old="1399" data-sale="36" data-id="p5">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 36% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p5.html" aria-label="View Classic White Shirt"><img src="assets/products/p5.webp"
+                 alt="Illustrative classic white shirt" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p5" aria-pressed="false" aria-label="Save Classic White Shirt"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p5.html">Classic White Shirt</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Cotton blend · Slim</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p5.html">Classic White Shirt</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹899</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹1,399</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹500</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#f7f7f5" aria-hidden="true"></span>White</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Classic White Shirt">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p5.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Straight Fit Jeans" data-cat="jeans" data-price="1199" data-old="1899" data-sale="37" data-id="p6">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 37% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p6.html" aria-label="View Straight Fit Jeans"><img src="assets/products/p6.webp"
+                 alt="Straight fit jeans" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p6" aria-pressed="false" aria-label="Save Straight Fit Jeans"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p6.html">Straight Fit Jeans</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Denim · Mid rise</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p6.html">Straight Fit Jeans</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹1,199</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹1,899</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹700</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#252e43" aria-hidden="true"></span>Dark indigo</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Straight Fit Jeans — sizes 30 to 36">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">30</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">32</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">34</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">36</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p6.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Relaxed Cotton Tee" data-cat="tees" data-price="499" data-old="799" data-sale="38" data-id="p7">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 38% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p7.html" aria-label="View Relaxed Cotton Tee"><img src="assets/products/p7.webp"
+                 alt="Relaxed cotton tee" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p7" aria-pressed="false" aria-label="Save Relaxed Cotton Tee"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p7.html">Relaxed Cotton Tee</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Cotton · Regular fit</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p7.html">Relaxed Cotton Tee</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹499</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹799</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹300</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#b7a68c" aria-hidden="true"></span>Beige</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Relaxed Cotton Tee">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn is-out min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false" disabled title="Out of stock">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p7">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p7.html">View details <span aria-hidden="true">→</span></a></article>
+<article class="pcard flex flex-col" data-reveal="card" data-name="Denim Trucker Jacket" data-cat="jackets" data-price="1749" data-old="3499" data-sale="50" data-id="p8">
+          <div class="pcard__media skel aspect-square [border:1px_solid_var(--primary-text)] relative overflow-hidden [background:rgba(23,21,18,.06)]">
+            <span class="pcard__sale absolute top-[10px] left-[10px] z-[2] [padding:4px_8px] [background:var(--accent)] [color:var(--accent-contrast)] [font-size:.625rem] font-bold [letter-spacing:.12em] uppercase">Sale · 50% Off</span>
+            <a class="pcard__image-link block h-full w-full absolute inset-0" href="product-p8.html" aria-label="View Denim Trucker Jacket"><img src="assets/products/p8.webp"
+                 alt="Denim trucker jacket" loading="lazy" width="444" height="444"></a><button type="button" class="v5-save absolute right-2.5 top-2.5 z-10 grid h-10 w-10 place-items-center rounded-full bg-white text-neutral-900 shadow-sm" data-save-id="p8" aria-pressed="false" aria-label="Save Denim Trucker Jacket"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.7 0L12 5.7l-1.1-1.1a5.4 5.4 0 0 0-7.7 7.7l1.1 1.1L12 21l7.7-7.6 1.1-1.1a5.4 5.4 0 0 0 0-7.7Z"/></svg></button>
+          </div>
+          <div class="pcard__body grid gap-2 [margin-top:var(--s3)] [padding-top:var(--s3)] [border-top:1px_solid_var(--line)]">
+          <div class="pcard__app hidden [grid:gap:4px] mt-2 pt-2 [border-top:1px_solid_var(--line)]" aria-hidden="false">
+            <p class="pcard__app-name [font-size:.8125rem] font-semibold [line-height:1.25] m-0 [display:-webkit-box] overflow-hidden [min-height:2.5em]"><a href="product-p8.html">Denim Trucker Jacket</a></p>
+            <div class="price-row">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]"></span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]"></span>
+            </div>
+            <p class="pcard__app-meta [font-size:.6875rem] [color:var(--muted-text)]">Poly-cotton · Roomy</p>
+            <span class="pcard__app-free inline-flex items-center gap-1 [font-size:.625rem] font-semibold [color:#2e7d32] whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>Delivery calculated at checkout</span>
+            <div class="pcard__app-row grid gap-[6px] mt-[2px]">
+              <button class="pcard__app-atc min-h-9 [padding:0_10px] w-full inline-flex items-center justify-center gap-[6px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:.75rem] font-bold [letter-spacing:.14em] uppercase" type="button" aria-haspopup="dialog">Add Size</button>
+            </div>
+          </div>
+          
+<h3 class="pcard__name [font-size:var(--title)] font-semibold [line-height:1.3] [letter-spacing:0]"><a href="product-p8.html">Denim Trucker Jacket</a></h3>
+            <div class="pcard__price-row flex items-baseline gap-2 flex-wrap">
+              <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]">₹1,749</span>
+              <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]">₹3,499</span>
+              <span class="price--off [font-size:.6875rem] font-bold [color:var(--accent)] [letter-spacing:.06em] uppercase">Save ₹1,750</span>
+            </div>
+            <div class="pcard__meta flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-3 h-3 rounded-full border border-neutral-400 shrink-0" style="background:#4e718f" aria-hidden="true"></span>Mid blue denim</span>
+            </div>
+            <div class="pcard__sizes flex gap-[6px]" role="group" aria-label="Choose size for Denim Trucker Jacket">
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">S</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="true">M</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">L</button>
+              <button class="size-btn min-w-10 min-h-10 [padding:0_8px] inline-flex items-center justify-center [border:1px_solid_var(--line)] [background:var(--surface)] [font-size:.75rem] font-semibold [letter-spacing:.06em]" type="button" aria-pressed="false">XL</button>
+            </div>
+            <button class="pcard__atc mt-[2px] min-h-11 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] inline-flex items-center justify-center gap-2 [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" type="button" data-atc="p8">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+              Add to Cart
+            </button>
+          </div>
+        <a class="card-detail-link [font-size:.73rem] uppercase font-bold flex justify-between mt-[10px] [padding:10px_0] [border-top:1px_solid_var(--line)]" href="product-p8.html">View details <span aria-hidden="true">→</span></a></article>
+</div>
+<div class="border border-neutral-200 py-14 px-4 text-center" id="shopEmpty" hidden><h2 class="text-2xl">No matching products</h2><p class="text-sm text-neutral-600 mt-3 mb-5">Change your filters or save some styles to start a collection.</p><button class="bg-neutral-900 text-white px-6 py-3 text-sm" type="button" id="emptyReset">Clear filters</button></div>
+</div></div></section></main>
+
+<!-- ══════════ 12 · Footer ══════════ -->
+<footer class="footer on-dark [background:var(--surface-ink)] [color:var(--background)] [padding-block:clamp(44px,5vw,72px)_20px]">
+  <div class="wrap [width:min(var(--wrap),calc(100%_-_2_*_var(--pad)))] [margin-inline:auto]">
+    <div class="footer__grid grid [grid-template-columns:repeat(12,1fr)] [gap:32px_18px]">
+      <div class="footer__brand [grid-column:span_4]">
+        <a href="index.html" aria-label="SK 47 Mens Wear — Home">
+          <span class="logo w-[126px] h-auto block [color:var(--primary-text)]" aria-hidden="true"><img src="assets/sk47-logo.svg" width="307" height="181" alt=""></span>
+        </a>
+        <p>Menswear &amp; streetwear. Theruvukadai.</p>
+      </div>
+
+      <div class="footer__col [grid-column:span_2]">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="shop.html?category=shirts" data-cat-link="shirts">Shirts</a></li>
+          <li><a href="shop.html?category=tees" data-cat-link="tees">T-Shirts</a></li>
+          <li><a href="shop.html?category=jeans" data-cat-link="jeans">Jeans</a></li>
+          <li><a href="shop.html?category=jackets" data-cat-link="jackets">Jackets</a></li>
+          <li><a href="shop.html?category=sale" data-cat-link="sale">Sale Items</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col [grid-column:span_2]">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop the Catalog</a></li>
+          
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#faq">FAQ &amp; Returns</a></li>
+          <li><a href="index.html#location">Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col [grid-column:span_2]">
+        <h3>Contact</h3>
+        <ul>
+          <li><span>Theruvukadai, TN</span></li>
+          <li><a href="tel:+917200240311">+91 72002 40311</a></li>
+          <li><a href="https://wa.me/917200240311" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col [grid-column:span_2]">
+        <h3>Social</h3>
+        <ul>
+          <li><span>Instagram</span></li>
+          <li><span>Facebook</span></li>
+          <li><a href="https://wa.me/917200240311" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom flex justify-between [gap:var(--s3)] flex-wrap mt-9 [padding-top:var(--s4)] [border-top:1px_solid_var(--line-dark)] [font-size:var(--label)] [color:rgba(246,244,239,.72)]">
+      <span>© <span id="year"></span> SK 47 Mens Wear. All rights reserved.</span>
+      <button class="footer__back inline-flex items-center gap-2 min-h-11 [padding:0_8px] [margin:-8px] font-semibold [letter-spacing:.13em] uppercase" id="backTop" type="button">
+        <span aria-hidden="true">↑</span> Back to top
+      </button>
+    </div>
+  </div>
+</footer>
+
+<!-- Search Dialog -->
+<dialog class="search [width:min(560px,calc(100%_-_28px))] p-0 [border:1px_solid_var(--primary-text)] [background:var(--surface)] [color:var(--primary-text)] [box-shadow:0_24px_70px_rgba(23,21,18,.35)]" id="searchDialog" aria-labelledby="searchTitle">
+  <form class="search__inner relative grid [gap:var(--s4)] [padding:clamp(20px,4vw,32px)]" id="searchForm" role="search" novalidate>
+    <button class="search__close absolute top-3 right-3 w-[38px] h-[38px] grid [border:1px_solid_var(--line)] rounded-full" id="searchClose" type="button" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
+    <div>
+      <p class="eyebrow inline-flex items-center gap-[10px] [margin:0_0_var(--s3)] [font-size:var(--label)] font-semibold [letter-spacing:.18em] uppercase [color:var(--muted-text)]" style="margin-bottom:4px">Search</p>
+      <h2 class="h2 [font-size:var(--headline)]" id="searchTitle" style="font-size:1.5rem">Find a style</h2>
+    </div>
+    <div class="search__field flex flex-wrap gap-[10px]">
+      <label class="sr-only" for="q">Search SK 47</label>
+      <input id="q" name="q" type="search" placeholder="Shirts, jeans, jackets…" autocomplete="off"
+             aria-describedby="searchErr">
+      <button class="btn btn--accent relative overflow-hidden inline-flex items-center justify-center [gap:var(--s2)] min-h-12 [padding:0_24px] [background:var(--btn-bg)] [color:var(--btn-fg)] [border:1px_solid_var(--btn-border)] [border-radius:var(--radius)] [font-size:var(--label)] font-semibold [letter-spacing:.14em] uppercase" type="submit">Search</button>
+    </div>
+    <p class="search__err [font-size:var(--caption)] [color:var(--accent-ink)] m-0 hidden" id="searchErr" role="alert">Type something first — even one letter helps.</p>
+    <p class="search__hint [font-size:var(--caption)] [color:var(--muted-text)] m-0">
+      Popular: <a href="shop.html?category=shirts" data-cat-link="shirts">Shirts</a>, <a href="shop.html?category=tees" data-cat-link="tees">T-Shirts</a>,
+      <a href="shop.html?category=jeans" data-cat-link="jeans">Jeans</a>, <a href="shop.html?category=jackets" data-cat-link="jackets">Jackets</a>
+    </p>
+  </form>
+</dialog>
+
+<!-- Cart Drawer (ecommerce core) -->
+<div class="cart__scrim fixed inset-0 z-[110] [background:rgba(19,18,16,.55)]" id="cartScrim" aria-hidden="true"></div>
+<aside class="cart fixed [inset:0_0_0_auto] [width:min(420px,100vw)] z-[120] flex flex-col [background:var(--surface)] [color:var(--primary-text)] [border-left:1px_solid_var(--primary-text)] [box-shadow:-24px_0_60px_rgba(19,18,16,.4)]" id="cartDrawer" inert role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="cart__head flex items-center justify-between [gap:var(--s3)] [padding:var(--s4)_var(--s5)] [border-bottom:1px_solid_var(--primary-text)]">
+    <div>
+      <p class="cart__title font-extrabold [font-stretch:125%] [font-size:1.15rem] uppercase [letter-spacing:.02em]" id="cartTitle">Your Cart</p>
+      <p class="cart__count [font-size:.75rem] font-semibold [color:var(--muted-text)] mt-[2px]" id="cartCount">0 items</p>
+    </div>
+    <button class="cart__close w-11 h-11 grid [border:1px_solid_var(--line)] rounded-full" id="cartClose" type="button" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
+  </div>
+  <div class="cart__items [flex:1] overflow-y-auto [padding:var(--s4)_var(--s5)] grid [gap:var(--s4)]" id="cartItems">
+    <div class="cart__empty grid [justify-items:center] [gap:var(--s3)] [padding-block:var(--s8)] text-center" id="cartEmpty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path>
+        <path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path>
+      </svg>
+      <p>Your cart is empty — add something from the catalog and it shows up here.</p>
+      <button class="btn btn--sm relative overflow-hidden inline-flex items-center justify-center [gap:var(--s2)] [background:var(--btn-bg)] [color:var(--btn-fg)] [border:1px_solid_var(--btn-border)] [border-radius:var(--radius)] font-semibold [letter-spacing:.14em] uppercase min-h-11 [padding:0_18px] [font-size:.625rem]" id="cartBrowse" type="button">Browse the Catalog</button>
+    </div>
+  </div>
+  <div class="cart__foot [border-top:1px_solid_var(--primary-text)] [padding:var(--s4)_var(--s5)_var(--s5)]" id="cartFoot" hidden>
+    <p class="cart__line flex justify-between [gap:var(--s3)] [font-size:var(--caption)] [color:var(--muted-text)] [margin-bottom:var(--s2)]"><span>Subtotal (MRP)</span><span id="cartMrp">₹0</span></p>
+    <p class="cart__line flex justify-between [gap:var(--s3)] [font-size:var(--caption)] [color:var(--muted-text)] [margin-bottom:var(--s2)]"><span>You save</span><span class="cart__savings [color:var(--accent)] font-bold" id="cartSave">−₹0</span></p>
+    <p class="cart__line flex justify-between [gap:var(--s3)] [font-size:var(--caption)] [color:var(--muted-text)] [margin-bottom:var(--s2)]"><span>Delivery</span><span id="cartShip">—</span></p>
+    <p class="cart__total flex justify-between items-baseline [gap:var(--s3)] [padding-top:var(--s3)] [margin-bottom:var(--s2)] [border-top:1px_solid_var(--line)] [font-size:.8125rem] font-bold [letter-spacing:.1em] uppercase"><span>Estimated total</span><strong id="cartTotal">₹0</strong></p>
+    <p class="cart__note [font-size:.72rem] [color:var(--muted-text)] [margin:0_0_var(--s3)] [line-height:1.5]">Confirm final prices, stock, delivery and payment terms on WhatsApp.</p>
+    <button class="cart__checkout w-full inline-flex items-center justify-center gap-[9px] min-h-[50px] [background:var(--accent)] [color:var(--accent-contrast)] [border:1px_solid_var(--accent)] [border-radius:var(--radius)] [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" id="cartCheckout" type="button">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.44 0 9.84-4.4 9.84-9.84C21.9 6.4 17.48 2 12.04 2Zm5.76 14.06c-.24.68-1.4 1.3-1.94 1.34-.5.05-.98.23-3.3-.7-2.8-1.12-4.56-3.98-4.7-4.16-.14-.18-1.12-1.5-1.12-2.86 0-1.36.7-2.02.96-2.3.24-.26.54-.32.72-.32h.52c.16 0 .38-.06.6.46.22.54.78 1.9.84 2.04.06.14.1.3.02.48-.08.18-.16.3-.32.48-.16.18-.34.4-.48.54-.16.14-.32.3-.14.6.18.3.8 1.32 1.72 2.14 1.18 1.06 2.18 1.38 2.48 1.54.3.16.48.14.66-.08.18-.22.76-.88.96-1.18.2-.3.4-.24.68-.14.28.1 1.76.84 2.06.98.3.14.5.22.58.34.08.12.08.7-.16 1.38Z"/>
+      </svg>
+      Send order enquiry on WhatsApp
+    </button>
+    <button class="btn btn--outline btn--sm cart__keep relative overflow-hidden inline-flex items-center justify-center [gap:var(--s2)] [background:var(--btn-bg)] [color:var(--btn-fg)] [border:1px_solid_var(--btn-border)] [border-radius:var(--radius)] font-semibold [letter-spacing:.14em] uppercase min-h-11 [padding:0_18px] [font-size:.625rem] w-full [margin-top:var(--s2)]" id="cartKeep" type="button">Keep Shopping</button>
+  </div>
+</aside>
+
+<!-- Size bottom sheet (mobile commerce pattern) -->
+<div class="sheet__scrim fixed inset-0 z-[130] [background:rgba(19,18,16,.55)]" id="sheetScrim" aria-hidden="true"></div>
+<section class="sheet fixed [inset:auto_0_0_0] z-[140] flex flex-col [background:var(--surface)] [color:var(--primary-text)] [border-top:1px_solid_var(--primary-text)] [padding:10px_var(--s5)_calc(var(--s5)_+_env(safe-area-inset-bottom,0px))] [border-radius:14px_14px_0_0] [max-height:min(78vh,640px)]" id="sizeSheet" inert role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="sheet__grab w-11 h-[5px] [margin:0_auto_var(--s4)] [flex:none] [background:var(--line)] [border-radius:99px]" aria-hidden="true"></div>
+  <div class="sheet__head flex items-center [gap:var(--s4)] [flex:none] [padding-bottom:var(--s4)] [border-bottom:1px_solid_var(--line)]">
+    <div class="sheet__img w-13 [aspect-ratio:4/5] [flex:none] [border:1px_solid_var(--line)] overflow-hidden [background:var(--background)]"><img id="sheetImg" src="" alt=""></div>
+    <div>
+      <h3 class="sheet__title [font-size:1rem] font-semibold m-0 [line-height:1.3]" id="sheetTitle">Select Size</h3>
+      <div class="sheet__price-row flex items-baseline gap-2 mt-1">
+        <span class="price [font-size:1.0625rem] font-bold [letter-spacing:.01em]" id="sheetPrice">₹0</span>
+        <span class="price--old [font-size:.8125rem] font-medium [color:var(--muted-text)] line-through [text-decoration-thickness:1px]" id="sheetOld"></span>
+      </div>
+    </div>
+  </div>
+  <p class="sheet__sizes-label [margin:var(--s5)_0_var(--s3)] [font-size:var(--label)] font-bold [letter-spacing:.13em] uppercase flex items-center justify-between">Select size <span id="sheetSizesNote">Tap a size to continue</span></p>
+  <div class="sheet__sizes grid grid-cols-4 gap-[10px] [flex:none]" id="sheetSizes" role="group" aria-label="Available sizes"></div>
+  <p class="sheet__cod flex items-center gap-[7px] [margin-top:var(--s4)] [font-size:.75rem] [color:var(--muted-text)]">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>
+    Cash on delivery · 7-day exchange
+  </p>
+  <button class="sheet__atc [margin-top:var(--s5)] w-full min-h-[50px] inline-flex items-center justify-center gap-2 [background:var(--primary-text)] [color:var(--background)] [border:1px_solid_var(--primary-text)] [border-radius:var(--radius)] [font-size:var(--label)] font-bold [letter-spacing:.12em] uppercase" id="sheetAtc" type="button" aria-disabled="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+    Add to Cart
+  </button>
+</section>
+
+<!-- App tab bar (mobile only) -->
+<nav class="tabbar fixed [bottom:0] [left:0] [right:0] z-[100] hidden [background:var(--surface)] [border-top:1px_solid_var(--primary-text)] [padding-bottom:env(safe-area-inset-bottom,0px)]" aria-label="Quick navigation">
+  <div class="tabbar__row grid grid-cols-4">
+    <a class="tabbar__tab relative flex flex-col items-center justify-center gap-[3px] min-h-14 [padding:6px_2px] [font-size:.625rem] font-semibold [letter-spacing:.04em] [color:var(--muted-text)]" href="index.html" id="tabHome">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11l8-7 8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5Z"></path><path d="M9.5 21v-6h5v6"></path></svg>
+      Home
+    </a>
+    <a class="tabbar__tab is-active relative flex flex-col items-center justify-center gap-[3px] min-h-14 [padding:6px_2px] [font-size:.625rem] font-semibold [letter-spacing:.04em] [color:var(--muted-text)]" href="shop.html" id="tabShop" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"></rect><rect x="13" y="4" width="7" height="7" rx="1"></rect><rect x="4" y="13" width="7" height="7" rx="1"></rect><rect x="13" y="13" width="7" height="7" rx="1"></rect></svg>
+      Shop
+    </a>
+    <button class="tabbar__tab relative flex flex-col items-center justify-center gap-[3px] min-h-14 [padding:6px_2px] [font-size:.625rem] font-semibold [letter-spacing:.04em] [color:var(--muted-text)]" id="tabSearch" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+      Search
+    </button>
+    <button class="tabbar__tab relative flex flex-col items-center justify-center gap-[3px] min-h-14 [padding:6px_2px] [font-size:.625rem] font-semibold [letter-spacing:.04em] [color:var(--muted-text)]" id="tabCart" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 8h11l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.9a1.6 1.6 0 0 1-1.6-1.8L6.5 8Z"></path><path d="M9 10V6.5a3 3 0 0 1 6 0V10"></path></svg>
+      Cart
+      <span class="tabbar__badge absolute top-[6px] [right:calc(50%_-_22px)] min-w-[17px] h-[17px] [padding:0_4px] grid [background:var(--accent)] [color:var(--accent-contrast)] [border-radius:99px] [font-size:.625rem] font-bold [line-height:1]" id="tabBadge" aria-hidden="true">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- Local GSAP + ScrollTrigger — used for sequenced entrance choreography only.
+     All hover/focus/state motion stays in CSS for compositor performance. -->
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

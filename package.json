@@ -1,0 +1,17 @@
+{
+  "name": "sk47-menswear-tailwind",
+  "version": "8.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./tailwind.input.css -o ./tailwind.css --minify",
+    "dev": "tailwindcss -i ./tailwind.input.css -o ./tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "6.0.0",
+    "gsap": "3.12.5"
+  }
+}
