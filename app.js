@@ -141,7 +141,7 @@
      ECOMMERCE CORE — catalog data, filters, cart drawer,
      WhatsApp checkout. Prices are demo values in ₹.
      ============================================================ */
-  var WA_NUMBER = '917200240311'; /* Store number supplied by the requester, India (+91). */
+  var WA_NUMBER = '91232323'; /* Store number supplied by the requester, India (+91). */
 
   /* product data mirrors the DOM cards (id -> card lookup) */
   var products = Object.assign({}, window.SK47_PRODUCTS || {});
